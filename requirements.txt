@@ -1,0 +1,31 @@
+# 東証自律取引エージェント — 依存パッケージ
+# SOUL.md 原則 III（能力の輪）に基づき、J-Quants APIを主データソースとして使用
+
+# --- J-Quants API クライアント ---
+jquants-api-client>=1.5.0
+
+# --- データ処理 ---
+pandas>=2.0.0
+numpy>=1.24.0
+
+# --- スケジューリング ---
+schedule>=1.2.0
+
+# --- 環境変数管理 ---
+python-dotenv>=1.0.0
+
+# --- HTTP クライアント（API通信） ---
+requests>=2.31.0
+
+# --- 統計・分析 ---
+scipy>=1.11.0
+
+# --- ロギング拡張 ---
+python-json-logger>=2.0.0
+
+# --- 日付処理 ---
+python-dateutil>=2.8.0
+
+# --- テスト ---
+pytest>=7.4.0
+pytest-cov>=4.1.0
